@@ -1,0 +1,13 @@
+# Archivos generados por make
+*.o
+CalculadoraNumGrande/calculadora
+CalculadoraNumGrande/pruebas
+CalculadoraNumGrande/pruebas_mult
+CalculadoraNumGrande/pruebas_div
+CalculadoraNumGrande/pruebas_calc
+CalculadoraNumGrande/prueba_tda
+CalculadoraNumGrande/estres
+
+# Configuración local del IDE
+.idea/
+.vscode/
