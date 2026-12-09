@@ -47,9 +47,10 @@ Las instrucciones de uso de la calculadora están en
 
 ## Autores
 
-- Mardonio Armando Abreu Torres
 - Estela Velázquez Hernández
 - Gerardo Uribe Alegria
+- Mardonio Armando Abreu Torres
+
 
 Profesor: Dr. Víctor Alberto Gómez Pérez.
 
